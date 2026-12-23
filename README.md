@@ -27,7 +27,6 @@
 | Платформа | Ссылка |
 |---|---|
 | Android (телефоны и планшеты, arm64) | [APK](https://github.com/rseeedMe/rsconnect/releases/latest/download/Ryse-android-arm64.apk) |
-| Android (эмулятор, x86_64) | [APK](https://github.com/rseeedMe/rsconnect/releases/latest/download/Ryse-android-x86_64.apk) |
 | Google Play | готовится |
 | Android TV и приставки (arm64) | тот же [APK](https://github.com/rseeedMe/rsconnect/releases/latest/download/Ryse-android-arm64.apk): управление пультом, подписка по коду от провайдера |
 | iOS / Apple TV | в разработке |
